@@ -1,0 +1,50 @@
+{
+  "mode": "demo",
+  "coins": [
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 68500,
+      "history": [
+        66000,
+        67200,
+        66500,
+        68000,
+        67500,
+        69100,
+        68500
+      ]
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price": 3450,
+      "history": [
+        3200,
+        3310,
+        3380,
+        3300,
+        3420,
+        3490,
+        3450
+      ]
+    },
+    {
+      "id": "solana",
+      "name": "Solana",
+      "symbol": "SOL",
+      "price": 148,
+      "history": [
+        142,
+        146,
+        144,
+        151,
+        149,
+        145,
+        148
+      ]
+    }
+  ]
+}
